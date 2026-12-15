@@ -1,0 +1,10 @@
+# Private database configuration
+htdocs/config/database.php
+
+# Local environment files
+.env
+.env.*
+
+# Temporary files
+*.log
+*.bak
