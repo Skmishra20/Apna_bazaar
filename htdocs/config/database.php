@@ -10,7 +10,7 @@ function db(): PDO
     $host = 'sql209.infinityfree.com';
     $name = 'if0_43412160_apnabazaar';
     $user = 'if0_43412160';
-    $pass = 'Apnabazaardb';
+    $pass = '00000000';
 
     $pdo = new PDO(
         "mysql:host={$host};dbname={$name};charset=utf8mb4",
